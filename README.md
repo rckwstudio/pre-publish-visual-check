@@ -2,9 +2,11 @@
 
 By rckwstudio.
 
-Your AI made beautiful content. You posted it. Then someone noticed the character changed face, the words are gibberish, the dog is bigger than the house, the greeting cannot be read on a phone, and the caption repeats the picture with a forced golden line.
+[繁體中文](README.zh.md)
 
-This skill catches that moment before you post. Not only images: posts, posters, game screens, app and web pages, product pages, short video covers and captions, any content a human must accept.
+Your AI made a beautiful image. You posted it. Then someone noticed the character changed face, the words are gibberish, the dog is bigger than the house, and the greeting cannot be read on a phone.
+
+This skill catches that moment before you post.
 
 ## One pass before publishing
 
