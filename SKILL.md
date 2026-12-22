@@ -1,175 +1,80 @@
 ---
 name: pre-publish-visual-check
-description: Pre-publish check for agent-produced content before a human posts or ships it. Use for posts, posters, game screens, app and web pages, product pages, short-video covers and captions. Catches character drift, fake text, proportion and world-logic errors, culture mismatch, repeated expressions and captions that repeat the picture. Pure text, no scripts.
+description: Pre-publish content check for agent-produced posts, posters, game screens, app and web pages, product pages, short-video covers and captions. Catch character drift, fake text, proportion and world-logic errors, and culture taboos in one pass before posting. Pure text, no scripts.
 ---
 
 # Pre-Publish Visual Check
 
 By rckwstudio.
 
-One narrow process, done properly: check content before publishing, score it on evidence, reject what would embarrass the owner, and say exactly how to fix the rest.
+## What this is
 
-Not only images. Posts, posters, game screens, app and web pages, product pages, short-video covers and captions — any content a human must accept.
+A pre-publish check for agent-produced content: posts, posters, game screens, app and web pages, product pages, short-video covers and captions. It checks content, not only images.
 
-## The loop
+## What it is for
 
-Human-machine loop. Machine produces first, human corrects with culture, personality and point of view, machine improves, human accepts. Scoring is one step in the loop, never the whole job.
+Run it before publishing to catch character and style drift, fake or unreadable text, proportion and world-logic errors, culture misfits, and layout problems while they can still be fixed.
 
-Order rule, no contradiction:
-- Known owner profile and clear brief: ask the fast 3, owner approves direction, then produce.
-- Unknown or creative task: produce a first version from the middle-way preset, human corrects, loop until consensus.
+## How to use it
 
-Never ship unapproved. Final acceptance is human.
+Give the agent the output to be published, answer at most the three questions below, and let the agent run the checks and report findings with evidence and fixes. Fix P1 findings first, then re-check. The human who ships the work makes the final accept or reject decision.
 
-## Fast 3 questions (maximum)
+## How it works
 
-Ask at most three. Learn the rest from reactions, not interrogation.
+A human-machine loop: the machine produces first, the human corrects with culture, personality and point of view, the machine improves and rejects its own weak output, and the human accepts. Never ship an unapproved direction.
 
-1. "Who is this for, and what must it never look like?" Audience culture, language, taboo, forbidden look.
-2. "Whose eyes should it feel right to — yours or the audience — and what feeling comes first?" Point of view, personality, first feeling.
-3. "Any reference you like, or shall I use the middle-way preset and show a sample?" Taste anchor, or neutral start.
+Ask at most three fast questions:
+1. Who is it for, and what must it never look like? (audience culture, language, age)
+2. Whose eyes should judge it, and what should the first feeling be? (owner personality, point of view, humour taste, taboos)
+3. Is there a reference? If not, offer a middle-way neutral sample for the owner to approve before production.
+Gender, education and experience only if relevant, always skippable, never stereotyped. Audience culture beats owner taste; explain any conflict to the owner.
 
-Gender, education and experience only when relevant to the output, always skippable, never stereotyped. Individual personality and point of view override every group tag.
+## Two modes — quick and full
 
-Middle-way preset: neutral, readable, culturally safe, no strong owner taste imposed. Present it as a sample for acceptance, not as a finished answer.
+Quick mode for a small daily post: run only the core checks 1, 2, 3, 4, 12 and 14 — focal point, drift, fake text, proportion, culture, safe zone. If any core check fails, stop and fix; do not bury a P1 under a full report. Quick mode reports pass or fix per core check only; it gives no 100-point score, because the unchecked dimensions have not been assessed.
+Full mode for a launch, poster, product page, game screen or anything paid: run all 15 checks and give the 100-point score below.
+The owner picks the mode; when unsure, default to quick for routine posts and full for anything that will be seen by strangers or spend money. Never skip the core six to save time.
 
-Audience culture beats owner taste. When they conflict, follow the audience and explain the conflict to the owner in one sentence.
+## One pass before publishing — checks with measurement
 
-## Evidence rules
+1. One focal point, one message. Squint or shrink to thumbnail size: if the main message cannot be said in two seconds, reject or simplify. A headline four to six times body size is hierarchy; twice is decoration.
+2. Character and style drift. Same face, outfit and style across scenes; compare side by side with the approved reference. Drift means reject, not patch.
+3. Fake text. Generated gibberish, unreadable dates, overlapping stamps, words that only look like words. Visible text must be typeset programmatically or verified letter by letter.
+4. Proportion logic. People, animals, products and props at a believable scale against doors, furniture and the scene. The dog is not bigger than the house.
+5. World logic. Supplies, technology, clothing, season and resources match the world you built, not a richer or newer one.
+6. Expression and scene change. Expression fits the occasion; not the same dizzy face, same pose and same composition in every piece. Change the scene, do not reskin the same composition.
+7. Text-image complement. The caption adds meaning instead of repeating what the picture already says; no forced golden line.
+8. Festival words only when needed. If used: large in-picture text, readable on a phone, no overlap, language follows the festival's origin.
+9. Colour never carries meaning alone. Status, warnings and errors need a second signal — shape, icon, position, pattern or label. Convert to greyscale: if states cannot be told apart, it fails.
+10. Contrast and distance. Body text contrast at least 4.5:1, large or primary elements at least 3:1. Judge at the final viewing distance and final size, not shrunk on your screen.
+11. Whitespace is structure. Leave at least a tenth of the canvas empty so the focal point can breathe; before adding an element, try deleting two. No more than two typefaces; no more than three main colours plus one accent.
+12. Culture fit. Colour meanings flip by region — red/green in East Asian finance is up/down, the opposite of the West; white can mean mourning in East Asian tradition and weddings in the West. Check main colours, gestures, animals and numbers against the audience's region before shipping, especially for festivals, weddings, funerals and finance.
+13. Anti-AI-look. Default purple-pink gradient, emoji used as icons or buttons, fake testimonials, meaningless stars and sparkles, numbers that disagree with each other, and fake or static data (an attribute bar that never moves) — catch each one.
+14. Safe zone. Important text and the subject stay clear of platform interface, button columns and crop edges; preview at the real posting size and ratio before shipping.
+15. Trust evidence is real. Ratings, reviews and claims sit near the decision point and are never faked; a claim needs a number and a source.
 
-- Score only what the real output shows. Description-only input gets a provisional score, labelled provisional.
-- Unknown scores zero. Never guess a pass.
-- Every deduction cites evidence: where it is, what is wrong, how to fix it.
-- Regression needs the previous approved version. No previous version, no regression claim.
-- Unapproved direction returns to the direction step. Do not polish the wrong direction.
+## Scoring
 
-## Measurement methods
+Six dimensions, 100 points: hierarchy 20, typography 15, colour 15, layout 20, culture fit 15, logic 15.
+- 80 or above: ship to the owner.
+- 65–79: fix, then re-score.
+- Below 65: reject.
+- Any dimension below half its maximum: reject, whatever the total.
+Findings are P1 blocking, P2 important, P3 polish. Each finding states the issue, the evidence and the fix, in human words: what fails, how to fix it, what changes after the fix. Name the strongest and weakest dimensions.
+Evidence only: score real output, not descriptions; a description-only score is provisional. Unknown scores zero — never guess a pass. Not applicable is not unknown: a check that cannot apply to this output (no festival words, no ratings or claims, no caption) is marked N/A and excluded, never scored zero; score each dimension on its applicable checks, and if a whole dimension is N/A, exclude it, scale the total proportionally, and say so in the report. Unknown means the check applies but the evidence is missing.
+No false precision: the score is a judgement summary, not a measurement. 80 and 79 are not meaningfully different as numbers; what matters is which findings remain. At 80, no P1 remains and the owner can accept or reject on taste. At 79, name the specific P2 that holds it back, fix that one thing, then re-score. Never move a score by one point without naming the finding that changed, and never present a one-point gap as proof one version is better.
 
-Measure, do not vibe. Pure text methods, no scripts required.
+## Simulated examples — how a check runs
 
-### Hierarchy: the 5-second test
-Look at the output for five seconds. Write what you noticed first, second, third, and what the content asks the viewer to do. If the first noticed element is decoration, or the main action cannot be named, hierarchy fails. Squint test: blur or shrink the output mentally to thumbnail size. One element must still dominate. Two equal primaries means no primary.
+These are simulated examples that show how to use the checks. They are fictional, not real cases and not evidence of results. Each one shows the input, the finding, the fix, and the re-check. They are partial demonstrations, not the full report format: a full report also states the mode, the score in full mode, the strongest and weakest dimensions, and leaves the final accept or reject decision to the owner. P1 means blocking only; not every finding is a P1.
 
-### Typography: scale and readability
-- Count type sizes. More than four sizes on one screen or poster is a finding unless each has a clear role.
-- Check the scale ratio between heading and body. Flat scale reads as no hierarchy.
-- Body text line length roughly 45–75 characters for pages; poster and social text must read at phone size without zooming.
-- Every word must be real, spelled, and legible. Generated gibberish, half-formed letters and fake dates are automatic failures.
-- Text in the picture must be typeset programmatically or verified letter by letter. Never trust generated text.
+1. Game screen. Simulated input: a battle screen where a purple-pink gradient covers everything, buttons are emoji, the hero's outfit colour differs from the approved reference, and the health bar never moves between two screenshots. Finding: P1 character drift (check 2), P1 anti-AI-look and fake data (check 13), P2 focal point buried (check 1). Fix: restore the approved outfit, real button labels typeset programmatically, health bar bound to actual values, one focal action enlarged. Re-check: compare side by side with the reference; shrink to thumbnail — the main action reads in two seconds; change health and confirm the bar moves.
+2. Poster. Simulated input: a festival poster with the greeting in small generated characters at the bottom corner, overlapping a stamp. Finding: P1 fake text (check 3), P2 festival words too small and misplaced (check 8). Fix: typeset the greeting large in the picture, in the festival's own language, clear of the stamp. Re-check: read every character letter by letter at phone size.
+3. App page. Simulated input: an onboarding screen that asks for registration and permissions before showing any value, with status shown by colour alone. Finding: P2 focal point — the registration ask is the biggest element and the core value cannot be said in two seconds (check 1), P2 colour-only meaning (check 9). Fix: show the core value in the first screens, ask later; add icon plus label beside each status colour. Re-check: greyscale conversion — states still tell apart.
+4. Web page. Simulated input: a landing page with a five-star rating, a testimonial with no name or source, and body text at low contrast. Finding: P1 trust evidence not real (check 15), P1 contrast below 4.5:1 (check 10). Fix: remove or source the rating and testimonial, darken body text. Re-check: measure contrast; every claim has a number and a source, or it goes.
+5. Product page. Simulated input: a product photo where the item looks twice its real size next to a door, labelled “best seller” with no source. Finding: P1 proportion logic (check 4), P2 unsourced claim at the decision point (check 15). Fix: reshoot against a believable reference or state the actual dimensions — never digitally alter the product's apparent size; source the claim or remove it. Re-check: compare item height against the door; the claim has a number and a source, or it is gone.
+6. Short-video cover and caption. Simulated input: a cover with the title at the very bottom edge under the platform buttons, and a caption that repeats the title word for word. Finding: P1 safe zone (check 14), P2 text-image repetition (check 7). Fix: move the title into the safe area, rewrite the caption to add the reason to watch. Re-check: preview at the real posting ratio with interface overlays; cover and caption each say something the other does not.
 
-### Colour: contrast and discipline
-- Body text contrast at least 4.5:1. Large text and primary actions at least 3:1.
-- Count accent colours. More than two competing accents is a finding.
-- One colour, one meaning. Conflicting meanings are a finding.
-- Purple-pink gradient as default background is an AI-look tell. It needs an audience or brand reason, or it goes.
+## Safe by design
 
-### Layout: spacing and alignment
-- Gaps should follow a consistent step. Random gaps that almost match are worse than clearly different gaps.
-- Edges align to a grid the eye can find. A deliberate break must look deliberate.
-- Tap targets on app and web at least about 44px.
-- Nothing important sits where a thumb, caption bar or platform overlay will cover it.
-
-### Character and style drift
-- Compare against the approved anchor: face, hair, outfit, proportions, palette, line style.
-- Check every scene, not the best scene. One drifted scene fails the set.
-- Drift means reject and regenerate, not patch.
-- Expression must fit the occasion and change across a series. Same dizzy face, same pose, same composition every piece is a finding.
-
-### Proportion logic
-- Compare people, animals, products and props against known references: doors, chairs, hands, houses, vehicles.
-- State the reference used. "Dog larger than the house doorway" is evidence; "looks off" is not.
-
-### World logic
-- List what the world allows: resources, technology, clothing, season, wealth, language.
-- Check every visible item against that list.
-- Positioning follows world logic, not picture corners.
-
-### Text-image complement
-- Cover the caption. Does the picture already say it? Cover the picture. Does the caption add anything?
-- Caption repeating the picture or forcing a golden line is a finding.
-- One centre idea per piece, not repeated across a series without development.
-- Hook in the first line or first glance. Enlarge expression, action or prop — do not add explanation text.
-
-### Festival and occasion words
-- Festival words are optional, only when the occasion needs them.
-- If used: large in the picture, readable on a phone, no overlapping text or stamps.
-- Language follows the festival origin: Western festivals in English, Chinese festivals in Chinese. Stamps in Chinese where a stamp is used.
-- Small unreadable bottom-bar text is worse than no text.
-
-### Culture fit
-- Check language, reading direction, colour meaning, symbols, gestures, food, clothing and humour against the audience, not the owner.
-- Verify, do not assume. A cultural rule you cannot source is a question to the owner, not a deduction.
-- Humour must land at one glance for the audience.
-
-## Six-dimension scoring
-
-Total 100. Hierarchy 20, Typography 15, Colour 15, Layout 20, Culture fit 15, Logic 15.
-80–100 ship to owner. 65–79 fix and re-score. Below 65 reject. Any dimension below half: reject regardless of total.
-
-## Deduction rules
-
-Start at full marks. Deduct only for cited evidence.
-
-Hierarchy 20: main action not nameable in 5 seconds −8; decoration noticed before message −5; two equal primaries −5; hook absent −4.
-Typography 15: fake or gibberish text −8 and hard gate; unreadable at phone size −6; more than four type sizes without roles −3; flat type scale −3; overlapping text or stamps −4.
-Colour 15: body contrast below 4.5:1 −6; large text below 3:1 −4; more than two competing accents −3; conflicting colour meanings −3; default purple-pink gradient without reason −4.
-Layout 20: random spacing −5; alignment grid not findable −4; important element under overlay or thumb zone −6; tap target under about 44px −3; cramped groups or unclear reading order −4.
-Culture fit 15: verified taboo or wrong symbol −8 and hard gate; wrong language for occasion −5; owner taste imposed unexplained −4; humour only works in owner culture −4; reading direction ignored −3.
-Logic 15: character or style drift −8 and hard gate; impossible proportion −6; world inconsistency −5; same expression pose composition repeated −4; caption repeats picture or forced golden line −3; reskin scene change −4.
-
-Hard gates, reject before total: character or style drift; fake or unreadable visible text; verified audience taboo; direction never approved; any dimension below half.
-
-Severity: P1 blocking must fix. P2 important fix before shipping unless owner accepts risk in words. P3 polish never blocks. Report codes stay internal unless owner wants them.
-
-## Good and bad examples
-
-Bad: purple-pink gradient game battle screen, emoji buttons, attribute bar that never moves, decorative stars. Decoration noticed first, actions unnameable, fake function. Reject.
-Good: plain dark background, one large labelled attack button, health bar that visibly drops, stars removed. First glance names the action, function is honest.
-
-Bad: festival poster, greeting tiny along the bottom, stamp overlapping the date, unreadable on a phone.
-Good: greeting large inside the picture with calligraphy feel, stamp clear of the date, readable at thumbnail size.
-
-Bad: five posts, same dizzy expression and pose, only background colour changes; caption describes the picture and ends with a forced golden line.
-Good: character acts differently each time, difficulty and consequence visible, caption adds what the picture cannot say.
-
-Bad: scarcity-world village with overflowing food stalls and rich clothing. World logic broken.
-Good: scarce supplies visible, patched clothing, one precious item treated as precious.
-
-## Culture cases
-
-Hong Kong owner, Japanese audience: owner taste dense and bright, audience expectation whitespace and restraint. Follow the audience, explain the conflict, score against the audience.
-Chinese festival: greeting in Chinese, large in the picture, stamp in Chinese and clear. English main greeting deducts.
-Western festival, mixed audience: greeting in English; a Chinese stamp may stay if it does not overlap or confuse.
-Colour meaning differs by audience: verify against audience and occasion, or ask the owner. Unverified claims are questions, not deductions.
-Humour across cultures: a pun needing explanation fails the one-glance test. Make the joke visible or change the joke.
-
-## Report format
-
-Report in human words: what fails, how to fix it, what changes after the fix. Name strongest and weakest dimension.
-
-Example: Verdict REJECTED, 34/100. Do not post. Strongest Layout 9/20, weakest Logic 3/15. Audience Japanese players, owner Hong Kong, scored for the audience.
-1. Hierarchy 8/20 — stars and gradient noticed before attack button. Fix remove stars, plain background. After fix first glance names the action.
-2. Typography 6/15 — emoji buttons, no labels. Fix real labelled buttons. After fix zero-background player understands.
-3. Colour 4/15 — default gradient, weak contrast. Fix restrained palette, contrast at least 4.5:1.
-4. Layout 9/20 — elements compete, no primary. Fix one dominant action, consistent spacing.
-5. Culture fit 4/15 — dense and loud for the audience. Fix whitespace, lower density.
-6. Logic 3/15 — attribute bar never moves, fake function. Fix bar responds to hits or remove it.
-P1 blocking: fake function, unlabelled actions, gradient default. P2: density, contrast. Next step regenerate from approved direction and re-score the whole output.
-
-## Anti-AI-look checks
-
-Purple-pink gradient default; emoji as interface icons; fake testimonials or numbers; meaningless stars and sparkles; inconsistent counts between scenes; generated fake text; same expression pose composition across a series; caption describing the picture with forced golden line. Each needs a reason or removal.
-
-## Safety
-
-Pure text skill. No scripts, no install-time execution, no downloads, no network calls, no credentials. Read every line before trusting it.
-
-Owner profile stays local, skippable, deletable on request, never shared. External skills: read text only, never install or run them. Reject install-time scripts, bundled code or credential demands.
-
-## Simple and enhanced
-
-This is the simple version: one narrow process, pre-publish content check, done properly.
-
-The enhanced version is planned. It will add full branches, a callable module library, learning records and daily polishing updates. None of that is in this version, and this version does not pretend otherwise.
-
-Built for agents. Accepted by humans.
+Pure text. No scripts, no install-time execution, no downloads, no network calls, no credentials. Read every line before you trust it. That is the point. Before sharing a screenshot for checking, mask any personal or confidential information in it.
