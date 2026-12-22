@@ -22,6 +22,16 @@ A human-machine loop. The machine produces first, the human corrects with cultur
 
 Every output is scored on six dimensions out of 100: hierarchy, typography, colour, layout, culture fit and logic. Eighty or above ships, 65 to 79 gets fixed and re-scored, below 65 is rejected. The report speaks human: what fails, how to fix it, and what changes after the fix.
 
+## Install
+
+Any agent:
+```
+npx skills add rckwstudio/pre-publish-visual-check
+```
+Or copy SKILL.md into your agent skills folder, for example ~/.claude/skills/pre-publish-visual-check/SKILL.md, and restart your agent.
+
+Read SKILL.md before you install it. It is plain text and takes two minutes.
+
 ## Safe by design
 
 Pure text. No scripts, no install-time execution, no downloads, no network calls, no credentials. Read every line before you trust it. That is the point.
