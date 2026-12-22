@@ -2,9 +2,9 @@
 
 By rckwstudio.
 
-Your AI made a beautiful image. You posted it. Then someone noticed the character changed face, the words are gibberish, the dog is bigger than the house, and the greeting cannot be read on a phone.
+Your AI made beautiful content. You posted it. Then someone noticed the character changed face, the words are gibberish, the dog is bigger than the house, the greeting cannot be read on a phone, and the caption repeats the picture with a forced golden line.
 
-This skill catches that moment before you post.
+This skill catches that moment before you post. Not only images: posts, posters, game screens, app and web pages, product pages, short video covers and captions, any content a human must accept.
 
 ## One pass before publishing
 
@@ -21,16 +21,6 @@ This skill catches that moment before you post.
 A human-machine loop. The machine produces first, the human corrects with culture, personality and point of view, the machine improves, and the human accepts. Three fast questions maximum, with a middle-way preset when you have no reference to show.
 
 Every output is scored on six dimensions out of 100: hierarchy, typography, colour, layout, culture fit and logic. Eighty or above ships, 65 to 79 gets fixed and re-scored, below 65 is rejected. The report speaks human: what fails, how to fix it, and what changes after the fix.
-
-## Install
-
-Any agent:
-```
-npx skills add rckwstudio/pre-publish-visual-check
-```
-Or copy SKILL.md into your agent skills folder, for example ~/.claude/skills/pre-publish-visual-check/SKILL.md, and restart your agent.
-
-Read SKILL.md before you install it. It is plain text and takes two minutes.
 
 ## Safe by design
 
