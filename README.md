@@ -53,3 +53,7 @@ Or copy `SKILL.md` into your agent's skills folder, for example `~/.claude/skill
 The skill file itself is pure text: no scripts, no downloads, no network calls and no credentials inside it. The `npx skills add` install route is different — that tool itself downloads and runs code to fetch the file. If you want no install-time execution at all, read `SKILL.md` line by line first, then copy it into your skills folder manually. Read every line before you trust it — that is the point.
 
 By rckwstudio.
+
+## Copyright
+
+Copyright (c) 2026 rckwstudio. All rights reserved. Free to use as-is; no resale, redistribution or derivative distribution without permission. See [COPYRIGHT](COPYRIGHT).

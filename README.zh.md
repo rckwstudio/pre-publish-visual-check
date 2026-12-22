@@ -53,3 +53,7 @@ npx skills add rckwstudio/pre-publish-visual-check
 技能檔案本身是純文字，內裡沒有 script、沒有下載、沒有網絡呼叫、不索取憑證。`npx skills add` 安裝路徑不同，該工具本身會下載並執行程式以取得檔案。如果你希望完全沒有安裝時執行，先逐行讀完 `SKILL.md`，再手動複製到 skills 資料夾。信任之前逐行讀完，這正是重點。
 
 By rckwstudio。
+
+## 版權
+
+Copyright (c) 2026 rckwstudio，版權所有。可免費原樣使用；未經許可，不得轉售、再散佈或散佈改作版本。詳見 [COPYRIGHT](COPYRIGHT)。
