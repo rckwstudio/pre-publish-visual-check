@@ -2,6 +2,8 @@
 
 By rckwstudio.
 
+[繁體中文](README.zh.md)
+
 Catch the dog that is bigger than the house before your audience does.
 
 Pre-Publish Visual Check is a free agent skill for checking agent-produced content before it goes out: posts, posters, game screens, app and web pages, product pages, short-video covers and captions. It checks content, not only images.

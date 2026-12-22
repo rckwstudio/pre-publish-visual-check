@@ -2,6 +2,8 @@
 
 By rckwstudio。
 
+[English](README.md)
+
 狗比房子還大，不要等觀眾先發現。
 
 Pre-Publish Visual Check 是一個免費的 agent skill，在內容發佈之前先檢查一次：帖文、海報、遊戲畫面、app 與 web 頁面、產品頁、短片封面與文案。它檢查的是內容，不只是圖片。
