@@ -32,6 +32,6 @@ Pure text. No scripts, no install-time execution, no downloads, no network calls
 
 This repository is the simple free version: one narrow process, pre-publish visual check, done properly.
 
-The enhanced version adds full branches for game, app, web, poster, product design and short video, a callable visual-logic module library your agent loads only when needed, learning records so it asks less next time, and daily polishing updates drawn from real human cases.
+The enhanced version is planned and will add full branches for game, app, web, poster, product design and short video, a callable visual-logic module library your agent loads only when needed, learning records so it asks less next time, and daily polishing updates drawn from real human cases.
 
 Built for agents. Accepted by humans.
